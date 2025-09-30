@@ -1,8 +1,8 @@
-# matlab leabra
+# matlab2c leabra
 
-wanky (and most cerainly bugged) c version of:
+wanky-wonky (and most cerainly bugged) c version of:
 
-https://github.com/emer/cemer/tree/15c2996298d0b8eaeed08e24e6723e25a09959a9/Matlab
+[matlab leabra basic model](https://github.com/emer/cemer/tree/master/Matlab)
 
 the main project:
 
